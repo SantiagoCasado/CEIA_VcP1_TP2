@@ -1,4 +1,4 @@
-# Procesamiento de Imágenes – TP Histogramas
+# Algoritmos de detección de foco
 **Carrera:** Especialiciación en Inteligencia Artificial
 **Materia:** Visión por Computadora I 
 **Autor:** Santiago Casado  
@@ -6,16 +6,15 @@
 ---
 
 ## Introducción
-Se resolvió el siguiente Trabajo Práctico 1 de Visión por Computadora I.
+Se resolvió el siguiente Trabajo Práctico 2 de Visión por Computadora I.
 ---
 
 ## Parte 1
-1. Implementar el algoritmo White Patch para librarnos de las diferencias de color de iluminación.
-2. Mostrar los resultados obtenidos y analizar las posibles fallas (si es que las hay) en el caso de
-White patch.
+1. Implementar del paper "Image Sharpness Measure for Blurred Images in Frequency Domain"
+2. Detectar ventana de máximo enfoque en una serie de frames a partir de un video.
+3. Mostrar los resultados obtenidos.
 
 ## Parte 2
-1. Para las imágenes img1_tp.png y img2_tp.png leerlas con OpenCV en escala de grisas y visualizarlas.
-2. Elija el numero de bins que crea conveniente y grafique su histograma, compare los histogramas
-entre si. Explicar lo que se observa, si tuviera que entrenar un modelo de clasificación/detección
-de imágenes, considera que puede ser de utilidad tomar como ‘features’ a los histogramas?
+1. Implementar del paper "Analysis of focus measure operators in shapefrom focus"
+2. Detectar ventana de máximo enfoque en una serie de frames a partir de un video.
+3. Mostrar los resultados obtenidos.
